@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 812a305c7d38cf0449e18f2ee11f0b25, type: 3}
+  m_Name: D_BraveHeart_Item
+  m_EditorClassIdentifier: 
+  <ItemName>k__BackingField: Brave Heart
+  <ItemIcon>k__BackingField: {fileID: 192855853, guid: 7ac33f7d26b997c45a0850fbfcf67f32, type: 3}
+  <Description>k__BackingField: Heart of the brave ones never falls down
+  <Rarity>k__BackingField: 0
+  <Type>k__BackingField: 1
+  <ItemDependency>k__BackingField:
+    rid: 5348202893720420352
+  references:
+    version: 2
+    RefIds:
+    - rid: 5348202893720420352
+      type: {class: BraveHeart_Dependency, ns: Powerfish.ItemSystem.Items, asm: Assembly-CSharp}
+      data:
+        itemData:
+          StatType: 1
+          Amount: 100

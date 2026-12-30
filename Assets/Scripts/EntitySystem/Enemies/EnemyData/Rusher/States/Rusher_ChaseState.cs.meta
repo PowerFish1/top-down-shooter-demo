@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< Updated upstream:Assets/Scripts/EntitySystem/Enemies/EnemyData/Rusher/States/Rusher_AttackState.cs.meta
+guid: 08a8eb942a6f1c246abccd74db791034
+========
+guid: 4af99c40c4c85344cb8c032f924cedd1
+>>>>>>>> Stashed changes:Assets/Scripts/EntitySystem/Enemies/EnemyData/Rusher/States/Rusher_ChaseState.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

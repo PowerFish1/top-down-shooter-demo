@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d19c1853fcd489489d9621a8d4dda12, type: 3}
+  m_Name: D_Rifle
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: Rifle
+  <Icon>k__BackingField: {fileID: -1978083032, guid: ca24308c5eb3db549b42eee9fddf2842, type: 3}
+  <Description>k__BackingField: Pierces enemies
+  <NumberOfAttacks>k__BackingField: 1
+  <WeaponType>k__BackingField: 1
+  <MeleeWeaponType>k__BackingField: 0
+  <RangedWeaponType>k__BackingField: 1
+  <ComponentDependencyList>k__BackingField:
+  - rid: 5348202873981501447
+  references:
+    version: 2
+    RefIds:
+    - rid: 5348202873981501447
+      type: {class: ProjectileSpawnerDependency, ns: Powerfish.WeaponSystem.WeaponComponents, asm: Assembly-CSharp}
+      data:
+        name: ProjectileSpawnerDependency
+        repeatData: 0
+        componentData:
+        - name: Attack 1
+          <SpawnInfos>k__BackingField:
+          - <Offset>k__BackingField: {x: 1, y: 1}
+            <Direction>k__BackingField: {x: 1, y: 1}
+            <ProjectilePrefab>k__BackingField: {fileID: 6278360232444380278, guid: ce27082f7dec5c741ae9332f82ddd361, type: 3}
+            <DamageDataPackage>k__BackingField:
+              <Amount>k__BackingField: 0
+            <KnockbackDataPackage>k__BackingField:
+              Strength: 0
+            <ArmorPenetrateDataPackage>k__BackingField:
+              PenetrationPercentege: 0
+            <BlastDataPackage>k__BackingField:
+              ExplosionRadius: 0
+              ExplosionDamage: 0
+              KnockbackStrength: 0
+            <PierceDataPackage>k__BackingField:
+              Pierce: 4
+            <SpriteDataPackage>k__BackingField:
+              <Sprite>k__BackingField: {fileID: -1978083032, guid: ca24308c5eb3db549b42eee9fddf2842, type: 3}
+            <LifeTimeDataPackage>k__BackingField:
+              LifeTime: 1
+            <MovementDataPackage>k__BackingField:
+              MovementSpeed: 120

@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6c1ea5bd52b1504ebf736d027902298, type: 3}
+  m_Name: Wave14_D1
+  m_EditorClassIdentifier:
+  WaveBatchesList:
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 3
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 0
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 5
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 10
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 3
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 15
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 3
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 20
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 5
+    BatchSpawnDelay: 25
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 5
+    BatchSpawnDelay: 30
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 5
+    BatchSpawnDelay: 35
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 40
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 45
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 50
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 55
+  - BatchItemsList:
+    - EntityPrefab: {fileID: 2073188796937287287, guid: b4794af6e758a834f86eb473b5d43d96, type: 3}
+      Count: 1
+    - EntityPrefab: {fileID: 1509710428622653601, guid: 5f5f82ac18a53da409316945f3c4452c, type: 3}
+      Count: 2
+    - EntityPrefab: {fileID: 4405994265430185258, guid: dc2714c0c5393924bb8b717755ab1afb, type: 3}
+      Count: 4
+    BatchSpawnDelay: 60

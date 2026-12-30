@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587e8d6a4573f184db224f17e6be5e40, type: 3}
+  m_Name: D_LevelSettings
+  m_EditorClassIdentifier: 
+  <LevelName>k__BackingField: Level 1
+  waves:
+  - WaveConfigData: {fileID: 11400000, guid: 0813def39c1f9db47aa7a5b4ee071709, type: 2}
+    WaveType: 1
+    WaveNumber: 1
+    WaveDuration: 20
+  - WaveConfigData: {fileID: 11400000, guid: 827ded538f1c1c9488f2c893b239bdc5, type: 2}
+    WaveType: 1
+    WaveNumber: 2
+    WaveDuration: 25
+  - WaveConfigData: {fileID: 11400000, guid: 24f1375b5c1a7784789f82eb9d4bf67c, type: 2}
+    WaveType: 1
+    WaveNumber: 3
+    WaveDuration: 30
+  - WaveConfigData: {fileID: 11400000, guid: 20a1540eabdc61848932fb2b44846a10, type: 2}
+    WaveType: 1
+    WaveNumber: 4
+    WaveDuration: 35
+  - WaveConfigData: {fileID: 11400000, guid: 1e53e45bdf4dd9d41bf2992e00f0a7a2, type: 2}
+    WaveType: 1
+    WaveNumber: 5
+    WaveDuration: 40
+  - WaveConfigData: {fileID: 11400000, guid: ca0c436f6fcdb5b4bac837930f2e608e, type: 2}
+    WaveType: 1
+    WaveNumber: 6
+    WaveDuration: 45
+  - WaveConfigData: {fileID: 11400000, guid: b57bc6ccd18665146ab731ffff57d28e, type: 2}
+    WaveType: 1
+    WaveNumber: 7
+    WaveDuration: 50
+  - WaveConfigData: {fileID: 11400000, guid: c2799c7ed3e313b47a4a287bd281bacc, type: 2}
+    WaveType: 1
+    WaveNumber: 8
+    WaveDuration: 55
+  - WaveConfigData: {fileID: 11400000, guid: 75a355e01d54f454b9dcc80c4bf077ce, type: 2}
+    WaveType: 1
+    WaveNumber: 9
+    WaveDuration: 60
+  - WaveConfigData: {fileID: 11400000, guid: ee7afc27fef18e3438ddcae4fae7cf1a, type: 2}
+    WaveType: 1
+    WaveNumber: 10
+    WaveDuration: 65
+  - WaveConfigData: {fileID: 11400000, guid: d374a7615a1e6094abbb8fa2b4f041b6, type: 2}
+    WaveType: 2
+    WaveNumber: 11
+    WaveDuration: 70
+  - WaveConfigData: {fileID: 11400000, guid: 585cc2c793b302d458c38d3d00bb9711, type: 2}
+    WaveType: 2
+    WaveNumber: 12
+    WaveDuration: 75
+  - WaveConfigData: {fileID: 11400000, guid: 18a1f12e9f077c94cbbed2ca225ebee4, type: 2}
+    WaveType: 2
+    WaveNumber: 13
+    WaveDuration: 80
+  - WaveConfigData: {fileID: 11400000, guid: fdc66bd5262e5784a83acd140225de37, type: 2}
+    WaveType: 2
+    WaveNumber: 14
+    WaveDuration: 85
+  - WaveConfigData: {fileID: 11400000, guid: 764ac933881db0c4ca2781d27d22147a, type: 2}
+    WaveType: 2
+    WaveNumber: 15
+    WaveDuration: 90
+  - WaveConfigData: {fileID: 11400000, guid: 9a66fdbf914c684419bd3525014a0ff9, type: 2}
+    WaveType: 2
+    WaveNumber: 16
+    WaveDuration: 95
+  - WaveConfigData: {fileID: 11400000, guid: ee33697319685ac46b69ee8356adc6f9, type: 2}
+    WaveType: 2
+    WaveNumber: 17
+    WaveDuration: 100
+  - WaveConfigData: {fileID: 11400000, guid: da412ec6cc669284786b6ac1beda7a08, type: 2}
+    WaveType: 2
+    WaveNumber: 18
+    WaveDuration: 105
+  - WaveConfigData: {fileID: 11400000, guid: 394413cbb1346a7489b85f2b660ed159, type: 2}
+    WaveType: 2
+    WaveNumber: 19
+    WaveDuration: 110
+  - WaveConfigData: {fileID: 11400000, guid: 7242f57b2ca1866478a8550946b9721b, type: 2}
+    WaveType: 3
+    WaveNumber: 20
+    WaveDuration: 115

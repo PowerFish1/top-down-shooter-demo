@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eb2ebb8936a622409f90f47a0e40268, type: 3}
+  m_Name: D_BasicZombie
+  m_EditorClassIdentifier: 
+  CharacterLayerMask:
+    serializedVersion: 2
+    m_Bits: 512
+  EntityType: 1
+  defaultFacingDirection: {x: 0, y: 1}
+  enemyStats:
+  - statType: 1
+    hasCap: 0
+    maxValue: 1000
+    initialValue: 40
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 2
+    hasCap: 0
+    maxValue: 100
+    initialValue: 10
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 3
+    hasCap: 0
+    maxValue: 50
+    initialValue: 0
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 6
+    hasCap: 1
+    maxValue: 5
+    initialValue: 0.7
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 7
+    hasCap: 1
+    maxValue: 40
+    initialValue: 2.2
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 12
+    hasCap: 0
+    maxValue: 1
+    initialValue: 5
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []
+  - statType: 0
+    hasCap: 0
+    maxValue: 1000
+    initialValue: 6
+    currentValue: 0
+    modifyValue: 0
+    starLevelMultipliers: []

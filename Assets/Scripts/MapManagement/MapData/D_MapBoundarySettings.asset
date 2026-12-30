@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f00be518e6a61fe4babad6af3563a0be, type: 3}
+  m_Name: D_MapBoundarySettings
+  m_EditorClassIdentifier: 
+  <UseAutoChessGrid>k__BackingField: 1
+  <CellSize>k__BackingField: 3
+  <CellRowCount>k__BackingField: 7
+  <CellColumnCount>k__BackingField: 11
+  <MapCellRowsCount>k__BackingField: 3
+  <MapCellColumnsCount>k__BackingField: 5
+  <EnableUnspawnableArea>k__BackingField: 1
+  <ShowMainArea>k__BackingField: 1
+  <ShowUnspawnableArea>k__BackingField: 1
+  <ShowSpawnableArea>k__BackingField: 1
+  <UseSpatialPartitioning>k__BackingField: 1
+  <GridCellSize>k__BackingField: 5
+  <DebugDrawGrid>k__BackingField: 1
+  <SpawnPointDensity>k__BackingField: 1
+  <MaxSpawnPointRetries>k__BackingField: 50
+  <PreGenerateAllSpawnPoints>k__BackingField: 1

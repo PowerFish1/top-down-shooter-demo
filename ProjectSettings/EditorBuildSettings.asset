@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/BootStrapScene.unity
+    guid: 1088048d047d08e44b4a6cfca2085353
+  - enabled: 1
+    path: Assets/Scenes/LoadingScene.unity
+    guid: 1c89bc1f3b423b642b587b0068740267
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 015f8d992f412824e8b421c7623ce3a9
+  - enabled: 1
+    path: Assets/Scenes/CombatScene.unity
+    guid: 1fc1e862177318844aac5db6e16e0003
+  m_configObjects: {}

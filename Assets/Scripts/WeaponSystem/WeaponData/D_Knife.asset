@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d19c1853fcd489489d9621a8d4dda12, type: 3}
+  m_Name: D_Knife
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: Knife
+  <Icon>k__BackingField: {fileID: 175853899, guid: 7ac33f7d26b997c45a0850fbfcf67f32, type: 3}
+  <Description>k__BackingField: Small knife is sharp
+  <NumberOfAttacks>k__BackingField: 1
+  <WeaponType>k__BackingField: 0
+  <MeleeWeaponType>k__BackingField: 0
+  <RangedWeaponType>k__BackingField: 0
+  <ComponentDependencyList>k__BackingField:
+  - rid: 5348202873981501443
+  - rid: 5348202873981501444
+  references:
+    version: 2
+    RefIds:
+    - rid: 5348202873981501443
+      type: {class: HitboxDependency, ns: Powerfish.WeaponSystem.WeaponComponents, asm: Assembly-CSharp}
+      data:
+        name: HitboxDependency
+        repeatData: 0
+        componentData:
+        - name: Attack 1
+          Debug: 0
+        <DetectableLayers>k__BackingField:
+          serializedVersion: 2
+          m_Bits: 8192
+    - rid: 5348202873981501444
+      type: {class: DamageDependency, ns: Powerfish.WeaponSystem.WeaponComponents, asm: Assembly-CSharp}
+      data:
+        name: DamageDependency
+        repeatData: 0
+        componentData:
+        - name: Attack 1
